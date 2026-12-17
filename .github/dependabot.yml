@@ -1,0 +1,11 @@
+# Monthly update PRs, with minor and patch bumps grouped into one PR per
+# ecosystem. Security advisories still open PRs immediately.
+version: 2
+updates:
+  - package-ecosystem: "github-actions"
+    directory: "/"
+    schedule:
+      interval: "monthly"
+    groups:
+      minor-and-patch:
+        update-types: ["minor", "patch"]
