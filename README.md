@@ -14,11 +14,7 @@ On macOS 15 Sequoia and later, go to **System Settings**, then **Privacy & Secur
 
 On older macOS, right-click the app and choose **Open**, then confirm.
 
-Or clear the warning from Terminal, then open AutoDim:
-
-```bash
-xattr -dr com.apple.quarantine /Applications/AutoDim.app
-```
+Keep Gatekeeper enabled and leave the app’s quarantine attribute in place.
 
 AutoDim is a free open-source app built by an indie developer, without a paid Apple developer certificate, and the source is right here.
 
@@ -65,7 +61,7 @@ What the research supports, and what it does not:
 - `./build.sh debug` adds the `--simulate-time HH:MM` and `--debug-window` launch arguments for testing the schedule.
 - `./build.sh check` runs the schedule math checks.
 - `swift Checks/GammaRecovery.swift` checks recovery after a display color-table reset. Run it with AutoDim open during a stable, non-neutral phase; it briefly clears the built-in display's tint and waits up to 40 seconds for recovery.
-- `VERSION=1.1.0 ./build.sh package` creates `build/AutoDim-1.1.0.dmg` and its SHA-256 file, then verifies the mounted app's signature and both CPU architectures. Use this command for release uploads rather than Finder's Compress action.
+- `VERSION=1.1.1 ./build.sh package` creates `build/AutoDim-1.1.1.dmg` and its SHA-256 file, then verifies the mounted app's signature and both CPU architectures. Use this command for release uploads rather than Finder's Compress action.
 - The Xcode project (`DisplayFilter.xcodeproj`) also builds the app but has not been built on the maintainer's machine.
 
 ## License
